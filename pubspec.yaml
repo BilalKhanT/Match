@@ -1,0 +1,71 @@
+name: Match
+description: "Movie Matching App"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # navigation
+  go_router: ^17.0.1
+
+  # state management
+  bloc: ^9.2.0
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.8
+  provider: ^6.1.5+1
+
+  # network
+  http: ^1.6.0
+
+  # secure storage
+  flutter_secure_storage: ^10.0.0
+
+  # utils
+  cupertino_icons: ^1.0.8
+  toastification: ^3.0.3
+  pinput: ^6.0.2
+  flutter_svg: ^2.2.3
+  animate_do: ^4.2.0
+  superellipse_shape: ^0.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: "launcher_icon"
+  ios: true
+  image_path: "assets/images/androidIcon.png"
+  adaptive_icon_foreground: "assets/images/androidIcon.png"
+  adaptive_icon_background: "#F9FAFB"
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/svgs/
+
+  fonts:
+    - family: Regular
+      fonts:
+        - asset: assets/fonts/MonaSans-Regular.ttf
+    - family: Medium
+      fonts:
+        - asset: assets/fonts/MonaSans-Medium.ttf
+    - family: SemiBold
+      fonts:
+        - asset: assets/fonts/MonaSans-SemiBold.ttf
+    - family: Bold
+      fonts:
+        - asset: assets/fonts/MonaSans-Bold.ttf
+

@@ -1,0 +1,10 @@
+class RouteNames {
+  static const String onBoardingRoute = '/onBoarding';
+  static const String loginRoute = '/login';
+  static const String signUpRoute = '/signUp';
+  static const String forgotPasswordRoute = '/forgotPassword';
+  static const String homeRoute = '/home';
+  static const String watchListRoute = '/watchList';
+  static const String chatRoute = '/chat';
+  static const String profileRoute = '/profile';
+}
